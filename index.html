@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <!-- ===== META: 基本設定 ===== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ===== SEO: meta基本設定 ===== -->
+    <title>レストラン暁 | 至高のフルコースで紡ぐ、記憶に残る一夜</title>
+    <meta name="description" content="レストラン暁は、厳選された旬の食材と伝統的な技法が織りなす至高のフルコースを提供する高級レストランです。大切な記念日や特別な夜に、洗練された空間と極上の料理で心からの感動をお届けいたします。">
+    <meta name="keywords" content="レストラン暁,高級レストラン,フルコース,ディナー,記念日,デート,美食,フランス料理">
+    <meta name="author" content="レストラン暁">
+    <link rel="canonical" href="https://akatsuki-restaurant.example.com/">
+
+    <!-- ===== SEO: OGP (SNS共有用) ===== -->
+    <meta property="og:title" content="レストラン暁 | 至高のフルコースで紡ぐ、記憶に残る一夜">
+    <meta property="og:description" content="厳選された食材と洗練された空間。レストラン暁で過ごす特別なディナータイム。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://akatsuki-restaurant.example.com/">
+    <meta property="og:site_name" content="レストラン暁">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- ===== SEO: 構造化データ (JSON-LD) ===== -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "レストラン暁",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "港区六本木 1-1-1",
+        "addressLocality": "東京都",
+        "postalCode": "106-0032",
+        "addressCountry": "JP"
+      },
+      "priceRange": "￥￥￥￥"
+    }
+    </script>
+
+    <!-- ===== STYLE: CSS変数定義 ===== -->
+    <style>
+        :root {
+            --bg-body: #ffffff;
+            --bg-section-alt: #f0f0f0;
+            --bg-dark: #000000;
+            --color-text: #000000;
+            --color-white: #ffffff;
+            --font-main: 'Arial', 'Yu Gothic', sans-serif;
+        }
+
+        /* ===== STYLE: リセット・共通 ===== -->
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: var(--bg-body); color: var(--color-text); font-family: var(--font-main); line-height: 1.6; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        h1, h2, h3 { font-weight: bold; }
+        a { text-decoration: none; color: inherit; }
+        .btn { display: inline-block; padding: 20px 40px; border: 2px solid #000; background: #000; color: #fff; font-weight: bold; transition: 0.3s; cursor: pointer; }
+        .btn:hover { background: #fff; color: #000; }
+        .section-padding { padding: 120px 20px; }
+
+        /* ===== STYLE: ナビゲーション ===== -->
+        header { position: fixed; width: 100%; top: 0; z-index: 1000; background: #fff; border-bottom: 2px solid #000; padding: 20px 0; }
+        .nav-inner { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: bold; }
+        .nav-links { display: flex; gap: 30px; font-weight: bold; }
+        .hamburger { display: none; font-weight: bold; cursor: pointer; border: 2px solid #000; padding: 5px 10px; }
+
+        /* ===== STYLE: ヒーローセクション ===== -->
+        .hero { background: var(--bg-dark); color: var(--color-white); height: 80vh; display: flex; align-items: center; justify-content: center; text-align: center; border-bottom: 2px solid #000; }
+        .hero h1 { font-size: 4rem; margin-bottom: 20px; }
+
+        /* ===== STYLE: 各セクション共通 ===== -->
+        .section-alt { background-color: var(--bg-section-alt); }
+        .sec-title { font-size: 2.5rem; margin-bottom: 60px; text-align: center; }
+
+        /* ===== STYLE: カード・グリッド ===== -->
+        .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+        .card { border: 2px solid #000; padding: 40px; }
+        .card h3 { margin-bottom: 20px; font-size: 1.5rem; }
+
+        /* ===== STYLE: フォーム ===== -->
+        .contact-form { max-width: 800px; margin: 0 auto; }
+        .form-group { margin-bottom: 30px; }
+        input, textarea { width: 100%; padding: 20px; border: 2px solid #000; font-family: inherit; font-size: 1rem; }
+
+        /* ===== STYLE: フッター ===== -->
+        footer { background: var(--bg-dark); color: var(--color-white); padding: 80px 20px; text-align: center; }
+
+        /* ===== STYLE: レスポンシブ (タブレット) ===== -->
+        @media (max-width: 1023px) {
+            .grid { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        /* ===== STYLE: レスポンシブ (スマホ) ===== -->
+        @media (max-width: 767px) {
+            .nav-links { display: none; position: absolute; top: 75px; left: 0; width: 100%; background: #fff; flex-direction: column; align-items: center; padding: 40px; border-bottom: 2px solid #000; }
+            .nav-links.active { display: flex; }
+            .hamburger { display: block; }
+            .grid { grid-template-columns: 1fr; }
+            .hero h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== SECTION: ナビゲーションバー ===== -->
+    <header>
+        <div class="container nav-inner">
+            <div class="logo">AKATSUKI</div>
+            <nav class="nav-links" id="nav-menu">
+                <a href="#about">CONCEPT</a>
+                <a href="#features">PHILOSOPHY</a>
+                <a href="#menu">MENU</a>
+                <a href="#contact">RESERVATION</a>
+            </nav>
+            <div class="hamburger" id="hamburger">MENU</div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ===== SECTION: ヒーロー ===== -->
+        <section class="hero">
+            <div class="container">
+                <h1>至高のフルコースで<br>記憶に残る一夜を</h1>
+                <p>洗練された空間で、極上の美食体験を。</p>
+            </div>
+        </section>
+
+        <!-- ===== SECTION: About / 概要 ===== -->
+        <section id="about" class="section-padding">
+            <div class="container">
+                <h2 class="sec-title">CONCEPT</h2>
+                <p style="text-align: center; max-width: 800px; margin: 0 auto; font-size: 1.2rem;">「暁」という名は、新しい始まりを意味します。私たちが提供するのは、単なる食事ではなく、お客様の人生における特別な瞬間に寄り添う「体験」です。熟練のシェフが織りなす芸術的な一皿を、どうぞ心ゆくまでお愉しみください。</p>
+            </div>
+        </section>
+
+        <!-- ===== SECTION: 特徴・強み ===== -->
+        <section id="features" class="section-padding section-alt">
+            <div class="container">
+                <h2 class="sec-title">PHILOSOPHY</h2>
+                <div class="grid">
+                    <article class="card">
+                        <h3>厳選素材</h3>
+                        <p>全国の契約農家から届く朝採れの野菜と、その日に水揚げされた最上級の魚介のみを使用。</p>
+                    </article>
+                    <article class="card">
+                        <h3>伝統と革新</h3>
+                        <p>クラシックなフランス料理の技法をベースに、現代的なエッセンスを加えた独自の調理法。</p>
+                    </article>
+                    <article class="card">
+                        <h3>至高のペアリング</h3>
+                        <p>ソムリエが厳選した希少なヴィンテージワインが、料理の魅力を最大限に引き出します。</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SECTION: サービス・コンテンツ詳細 ===== -->
+        <section id="menu" class="section-padding">
+            <div class="container">
+                <h2 class="sec-title">SIGNATURE COURSE</h2>
+                <div style="border: 2px solid #000; padding: 60px; max-width: 800px; margin: 0 auto;">
+                    <h3 style="margin-bottom: 20px;">季節のデギュスタシオンコース</h3>
+                    <p>アミューズ、前菜、魚料理、肉料理、デザート。旬の食材を最も美味しい状態で提供する全5品のコースです。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SECTION: お問い合わせフォーム ===== -->
+        <section id="contact" class="section-padding section-alt">
+            <div class="container">
+                <h2 class="sec-title">RESERVATION</h2>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group"><input type="text" placeholder="お名前" required></div>
+                    <div class="form-group"><input type="email" placeholder="メールアドレス" required></div>
+                    <div class="form-group"><textarea rows="5" placeholder="ご要望やアレルギー等"></textarea></div>
+                    <button type="submit" class="btn">予約リクエストを送信</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== SECTION: フッター ===== -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 RESTAURANT AKATSUKI. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // ===== JS: ハンバーガーメニュー =====
+        document.getElementById('hamburger').addEventListener('click', () => {
+            document.getElementById('nav-menu').classList.toggle('active');
+        });
+
+        // ===== JS: スムーススクロール =====
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+                document.getElementById('nav-menu').classList.remove('active');
+            });
+        });
+
+        // ===== JS: フォーム送信処理 =====
+        document.getElementById('contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('ご予約リクエストを承りました。');
+        });
+    </script>
+</body>
+</html>
